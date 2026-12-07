@@ -16,3 +16,6 @@ For iOS 16.7 - iOS 16.7.16
 
 Using Sideloadly to sideload the ipa with computer. You will have to refresh the app every 7 days 
 
+#known bug:
+orders won't be able to sent out
+
